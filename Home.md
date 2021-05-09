@@ -6,4 +6,6 @@ Firstly, I didn't quite manage proper git usage for this project because of the 
 
 # Project
 
+This project was undertaken for the Object Oriented Programming module of year 2 of my BSc Computer Science degree at the University of Winchester.
+
 The project brief was to create a system in which you can loan and return items in a library like system but the brief was open to what the program could be for as long as it contained basic loaning and returning functionality along with some other requirements that I will list at a later date.
