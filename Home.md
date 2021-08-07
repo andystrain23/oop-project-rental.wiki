@@ -17,3 +17,5 @@ In recognising feedback given to me upon submission and in some of my own analys
 1. Firstly, there is a lot of code in the main class that could have been split into its own classes.
 2. Inheritance could probably have been used more strongly rather than only using it for the windows. I had wanted to use it for different vehicle types but it all got streamlined in an effort to cut the time I spend developing the application nearing the deadline.
 3. Normalisation on the database is imperfect.
+
+**As with other repositories, I feel that it's important to document projects undertaken throughout university and make them available as a symbol of my development as a programmer.**
